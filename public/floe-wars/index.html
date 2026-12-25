@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-GB">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Floe Wars | AI2B Arcade</title>
+  <link rel="stylesheet" href="style.css" />
+  <body>
+    <main>
+      <header>
+        <h1>FLOE <b>WARS</b></h1>
+        <div>
+          <button id="rules">How to play</button>
+          <button id="change">New match</button>
+        </div>
+      </header>
+      <section>
+        <article id="blue"></article>
+        <div id="status" aria-live="polite"></div>
+        <article id="pink"></article>
+      </section>
+      <canvas
+        width="1000"
+        height="540"
+        id="ice"
+        aria-label="Drag a glowing animal backwards and release to fire"
+      ></canvas>
+      <footer>
+        <button id="replay">↶ Replay shot</button
+        ><span id="tip">Pull back to aim · Release to fire · Esc cancels</span
+        ><button id="boost">Super slide</button>
+      </footer>
+      <a
+        class="brand"
+        href="https://www.ai2b.co.uk/"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Created by <img src="ai2b.png" alt="AI2B" width="90" height="36"
+      /></a>
+    </main>
+    <dialog id="modal"></dialog>
+    <script src="game.js"></script>
+  </body>
+</html>
